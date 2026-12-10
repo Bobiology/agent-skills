@@ -53,7 +53,7 @@ Write and edit scientific and academic papers in LaTeX following rigorous resear
 [Context7](https://context7.com) maintains a registry of skills at [context7.com/skills](https://context7.com/skills) that can be installed directly into your AI coding assistant with a single command.
 
 ```bash
-npx ctx7 skills install /Jcardif/agent-skills
+npx ctx7 skills install /bobiology/agent-skills
 ```
 
 This will list the available skills — select the one you want to install.
@@ -63,7 +63,7 @@ This will list the available skills — select the one you want to install.
 You can also install skills using [Skills.sh](https://skills.sh):
 
 ```bash
-npx skills add Jcardif/agent-skills
+npx skills add Bobiology/agent-skills
 ```
 
 ## Usage
